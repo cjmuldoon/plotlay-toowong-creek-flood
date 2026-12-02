@@ -1,0 +1,4 @@
+event,aep_pct,under_water_ha,deeper_than_1m_ha,deepest_m,mean_depth_m,fastest_m_s,residential_address_points,of_them_units,at_h3_or_above
+5% AEP,5,17.4,6.8,4.2,0.91,4.76,66,28,22
+1% AEP,1,22.7,8.5,4.85,1.02,4.66,105,57,38
+0.2% AEP,0.2,31.4,11.7,5.53,1.13,4.45,186,112,83
