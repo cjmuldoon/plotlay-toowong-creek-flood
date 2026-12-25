@@ -1,4 +1,4 @@
-# Toowong Creek: three design floods, one study
+# Toowong Creek: three design floods from one study
 
 Brisbane City Council's Toowong Creek Flood Study (2023) for three of its design events, the 5%, 1% and 0.2% annual exceedance probability (AEP) events: how much ground is under water, how deep, the hazard classes from Australian Rainfall and Runoff 2019, and the residential address points inside each extent.
 
